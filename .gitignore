@@ -1,0 +1,55 @@
+# =========================================================================
+# Git Ignore Configuration for Gezi-Opera-Synthesis
+# =========================================================================
+
+# 1. Python virtual environments and dependencies
+venv/
+ENV/
+env/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# 2. Model checkpoints and large model files
+checkpoints/**/*.ckpt
+checkpoints/**/*.pt
+checkpoints/**/*.pth
+checkpoints/0109_hifigan_bigpopcs_hop128/model_ckpt_steps_280000.ckpt
+*.ckpt
+*.pt
+*.pth
+
+# 3. Local processed datasets and binarized data
+data/binary/
+data/processed/
+data/cache/
+
+# 4. Web server generated results
+web_flask/static/results/*.wav
+# Keep the results directory structure but ignore files inside
+!web_flask/static/results/.gitkeep
+
+# 5. Temporary directories and system trash
+-p/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# 6. Python bytecode and compilation cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 7. IDE settings
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
